@@ -1,63 +1,113 @@
+<div align="center">
+
+<img src="logo.png" width="128" alt="DST Server Manager logo">
+
 # DST Server Manager
 
-**English** · [Français](#français)
+**Run your Don't Starve Together dedicated server on Windows, without a single command line.**
 
-A dedicated server manager for Don't Starve Together, on Windows. Install the server, build your worlds, manage mods, backups and players, and keep an eye on everything from one application.
+[![Latest version](https://img.shields.io/github/v/release/Ozibaldone/DST-Server-Manager-Releases?label=latest%20version&color=c2410c)](../../releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Ozibaldone/DST-Server-Manager-Releases/total?label=downloads&color=57534e)](../../releases)
+![Status](https://img.shields.io/badge/status-beta-d97706)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0369a1)
+![Languages](https://img.shields.io/badge/languages-English%20%7C%20Fran%C3%A7ais-15803d)
 
-[**Download the latest version**](../../releases/latest) · [Join the Discord](https://discord.gg/t4uajTVNCx)
+### [⬇️ Download](../../releases/latest) · [💬 Discord](https://discord.gg/t4uajTVNCx) · [📝 What's new](../../releases)
 
-> The interface is in French for now. An English version is planned before 1.0.
+🇬🇧 **English** · [🇫🇷 Français](#-français)
 
-## What it does
+</div>
 
-**Server**
-- Installs and updates the Don't Starve Together dedicated server for you, no command line needed.
-- Starts, stops and restarts your worlds, with a warning to players before a shutdown.
-- Tells you when a new version of the game is out.
+---
 
-**Worlds**
-- Creates a cluster in a few steps: game mode, surface and caves, world generation and world settings.
-- Several clusters side by side, each with its own worlds.
-- A live console for each world.
+## ✨ In short
 
-**Mods**
-- Adds mods from the Steam Workshop, with their options shown as proper settings.
-- Keeps mods up to date.
+| | |
+|---|---|
+| 🖱️ **One click to install** | The app downloads the game server for you and keeps it up to date. |
+| 🌍 **Worlds made easy** | Surface, caves, world settings and mods, all from clear screens. |
+| 🛡️ **Safe by default** | Automatic backups, clean shutdowns, accounts with their own permissions. |
+| 🆓 **Free where it matters** | Everything needed to run a server is free. |
 
-**Backups**
-- Automatic and manual backups, restore and rollback.
+> 🚧 **Beta.** The app is usable every day, but bugs are possible. Tell us what you find: it shapes what comes next.
 
-**Players and moderation**
-- Who is online, player records, kick and ban, admin roles.
-- A scheduler for restarts, announcements and backups.
+## 🧰 What it does
 
-**Discord**
-- A bot for your own Discord server: server status, alerts, announcements and commands.
+| | Feature | What you get |
+|:-:|---|---|
+| 🖥️ | **Server** | Installs and updates the dedicated server. Starts, stops and restarts your worlds, and warns players first. |
+| 🌍 | **Worlds** | A cluster in a few steps: game mode, surface and caves, world generation. Several clusters side by side. A live console for each world. |
+| 🧩 | **Mods** | Add mods from the Steam Workshop. Their options show up as real settings. Updates are handled for you. |
+| 💾 | **Backups** | Automatic and manual backups, restore and rollback. |
+| 👥 | **Players** | Who is online, player records, kick and ban, admin roles. |
+| ⏰ | **Scheduler** | Planned restarts, announcements and backups. |
+| 🤖 | **Discord** | A bot for your own Discord server: status, alerts, announcements and commands. |
+| 🔐 | **Access** | One account per person, with its own password and permissions, a PIN per device, and a log of who did what. |
+| 🌐 | **Languages** | English and French. Each account keeps its own language. |
 
-**Access**
-- Accounts with a password and rights per person, and a log of who did what.
-- A PIN code per device.
+<details>
+<summary>💎 <b>Free or Advanced?</b></summary>
 
-Everything needed to run a server is free. A few extra comfort features are part of an optional Advanced plan.
+<br>
 
-## Install
+Everything needed to run a server is **free**: install, worlds, mods, backups, moderation, scheduler, Discord status and alerts.
 
-1. Download `DST-Server-Manager-<version>-Setup.exe` from the [latest release](../../releases/latest).
-2. Run it. The installer is not signed yet: Windows may show an "unknown publisher" warning on first launch.
-3. The application opens and guides you through installing the game server (about 5 GB).
+A few comfort features belong to an optional **Advanced** plan, such as automatic restart after a crash, automatic game updates, the chat bridge between the game and Discord, statistics and the spawn menu. A 7-day free trial lets you try them. Payment is not open yet.
 
-Requires Windows 10 or 11, 64-bit.
+</details>
 
-## Updates
+## 🚀 Install
 
-An installed copy updates by itself: it checks for a new version every hour, tells you when one is ready, and installs it when you click. Each [release](../../releases) lists what changed.
+1. ⬇️ Download **`DST-Server-Manager-<version>-Setup.exe`** from the [latest release](../../releases/latest).
+2. ▶️ Run it. Pick your language on first launch.
+3. 🎮 The app guides you through installing the game server (about 5 GB).
 
-## Bugs and ideas
+| Requirement | |
+|---|---|
+| System | Windows 10 or 11, 64-bit |
+| Disk space | About 6 GB |
+| Game account | A Klei account, to create your server token |
 
-- In the application: the bug icon at the bottom of the sidebar.
-- On the [Discord](https://discord.gg/t4uajTVNCx): the `bugs` and `ideas` channels, where you can vote for what matters most to you.
+> ⚠️ The installer is not signed yet: Windows may show an "unknown publisher" warning. Choose **More info**, then **Run anyway**.
 
-## Notice
+## 🔄 Updates
+
+The app updates itself: it learns about a new version within the hour, shows you what changed, and installs it when you click. Nothing to download again. Every [release](../../releases) lists what is new.
+
+## 🐛 Bugs and 💡 ideas
+
+| Where | How |
+|---|---|
+| 🖥️ In the app | The **Report a bug** button in the sidebar. You see the whole report before it is sent. |
+| 💬 On [Discord](https://discord.gg/t4uajTVNCx) | `report-a-bug` and `suggest-an-idea` to write one, `bug-reports` and `ideas` to vote for what matters most to you. |
+
+## ❓ Good to know
+
+<details>
+<summary><b>Do I need to know the command line?</b></summary>
+<br>
+No. SteamCMD, the server files and the configuration files are handled by the app.
+</details>
+
+<details>
+<summary><b>Can I manage my server from another device?</b></summary>
+<br>
+Yes. The app runs on the server PC and opens in a browser. With accounts turned on, you can reach it from another PC or a phone on your network.
+</details>
+
+<details>
+<summary><b>Does it touch my existing worlds?</b></summary>
+<br>
+Not unless you ask. An existing cluster can be imported, and the app makes a backup before any risky change.
+</details>
+
+<details>
+<summary><b>Is my server token safe?</b></summary>
+<br>
+Tokens and passwords are hidden by default and never leave your PC.
+</details>
+
+## 📜 Notice
 
 Unofficial fan project, not affiliated with Klei Entertainment. Don't Starve Together is a trademark of Klei Entertainment.
 
@@ -65,42 +115,65 @@ This repository only holds the application's releases.
 
 ---
 
-## Français
+## 🇫🇷 Français
 
-Gestionnaire de serveurs dédiés Don't Starve Together, pour Windows. Installer le serveur, construire ses mondes, gérer les mods, les sauvegardes et les joueurs, et tout surveiller depuis une seule application.
+<div align="center">
 
-[**Télécharger la dernière version**](../../releases/latest) · [Rejoindre le Discord](https://discord.gg/t4uajTVNCx)
+**Faites tourner votre serveur dédié Don't Starve Together sous Windows, sans une seule ligne de commande.**
 
-### Ce que fait l'application
+### [⬇️ Télécharger](../../releases/latest) · [💬 Discord](https://discord.gg/t4uajTVNCx) · [📝 Nouveautés](../../releases)
 
-- **Serveur** : installe et met à jour le serveur dédié du jeu, sans ligne de commande ; démarre, arrête et redémarre les mondes en prévenant les joueurs ; signale les nouvelles versions du jeu.
-- **Mondes** : création d'un cluster en quelques étapes (règle de jeu, surface et grottes, génération et réglages du monde), plusieurs clusters côte à côte, console en direct.
-- **Mods** : ajout depuis l'atelier Steam, options présentées comme de vrais réglages, mises à jour.
-- **Sauvegardes** : copies automatiques et à la demande, restauration et retour en arrière.
-- **Joueurs et modération** : joueurs en ligne, fiches, expulsion et bannissement, rôles ; planificateur de redémarrages, d'annonces et de copies.
-- **Discord** : un bot pour votre propre serveur Discord (état du serveur, alertes, annonces, commandes).
-- **Accès** : des comptes avec un mot de passe et des droits par personne, le journal de qui a fait quoi, un code PIN par appareil.
+</div>
 
-Tout ce qui fait tourner un serveur est gratuit. Quelques fonctions de confort font partie d'une offre Avancé, facultative.
+> 🚧 **Bêta.** L'application s'utilise tous les jours, mais des défauts sont possibles. Dites-nous ce que vous trouvez : c'est ce qui décide de la suite.
 
-### Installer
+### 🧰 Ce que fait l'application
 
-1. Télécharger `DST-Server-Manager-<version>-Setup.exe` depuis la [dernière version](../../releases/latest).
-2. Le lancer. L'installateur n'est pas encore signé : Windows peut afficher un avertissement « éditeur inconnu » au premier lancement.
-3. L'application s'ouvre et guide l'installation du serveur du jeu (environ 5 Go).
+| | Fonction | Ce que vous y gagnez |
+|:-:|---|---|
+| 🖥️ | **Serveur** | Installe et met à jour le serveur dédié. Démarre, arrête et redémarre vos mondes, en prévenant les joueurs. |
+| 🌍 | **Mondes** | Un cluster en quelques étapes : règle de jeu, surface et grottes, génération du monde. Plusieurs clusters côte à côte. Une console en direct par monde. |
+| 🧩 | **Mods** | Ajout depuis l'atelier Steam. Leurs options deviennent de vrais réglages. Les mises à jour sont faites pour vous. |
+| 💾 | **Sauvegardes** | Copies automatiques et à la demande, restauration et retour en arrière. |
+| 👥 | **Joueurs** | Qui est en ligne, fiches des joueurs, expulsion et bannissement, rôles. |
+| ⏰ | **Planificateur** | Redémarrages, annonces et copies programmés. |
+| 🤖 | **Discord** | Un bot pour votre propre serveur Discord : état, alertes, annonces et commandes. |
+| 🔐 | **Accès** | Un compte par personne, avec son mot de passe et ses droits, un code PIN par appareil, et le journal de qui a fait quoi. |
+| 🌐 | **Langues** | Français et anglais. Chaque compte garde sa langue. |
 
-Windows 10 ou 11, 64 bits.
+<details>
+<summary>💎 <b>Gratuit ou Avancé ?</b></summary>
 
-### Mises à jour
+<br>
 
-Une application installée se met à jour seule : elle regarde toutes les heures, prévient quand une version est prête et l'installe sur un clic. Chaque [version](../../releases) dit ce qui a changé.
+Tout ce qui fait tourner un serveur est **gratuit** : installation, mondes, mods, sauvegardes, modération, planificateur, état et alertes sur Discord.
 
-### Bugs et idées
+Quelques fonctions de confort font partie d'une offre **Avancé**, facultative : relance après un plantage, mise à jour automatique du jeu, discussion entre le jeu et Discord, statistiques, apparition d'objets. Une période d'essai de 7 jours permet de les essayer. Le paiement n'est pas encore ouvert.
 
-- Dans l'application : l'icône d'insecte en bas de la barre latérale.
-- Sur le [Discord](https://discord.gg/t4uajTVNCx) : les salons `bugs` et `ideas`, où l'on vote pour ce qui compte le plus.
+</details>
 
-### Mention
+### 🚀 Installer
+
+1. ⬇️ Télécharger **`DST-Server-Manager-<version>-Setup.exe`** depuis la [dernière version](../../releases/latest).
+2. ▶️ Le lancer. La langue se choisit au premier lancement.
+3. 🎮 L'application guide l'installation du serveur du jeu (environ 5 Go).
+
+Il faut Windows 10 ou 11 en 64 bits, environ 6 Go de disque et un compte Klei pour créer le jeton du serveur.
+
+> ⚠️ L'installateur n'est pas encore signé : Windows peut afficher « éditeur inconnu ». Choisir **Informations complémentaires**, puis **Exécuter quand même**.
+
+### 🔄 Mises à jour
+
+L'application se met à jour seule : elle apprend dans l'heure qu'une version est sortie, montre ce qui a changé et l'installe sur un clic. Chaque [version](../../releases) dit ce qui est nouveau.
+
+### 🐛 Bugs et 💡 idées
+
+| Où | Comment |
+|---|---|
+| 🖥️ Dans l'application | Le bouton **Signaler un bug** de la barre latérale. Le rapport est montré en entier avant de partir. |
+| 💬 Sur le [Discord](https://discord.gg/t4uajTVNCx) | `report-a-bug` et `suggest-an-idea` pour écrire, `bug-reports` et `ideas` pour voter. Le salon `francais` est là pour discuter en français. |
+
+### 📜 Mention
 
 Projet de fan non officiel, sans lien avec Klei Entertainment. Don't Starve Together est une marque de Klei Entertainment.
 
