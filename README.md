@@ -29,7 +29,9 @@
 | 🛡️ **Safe by default** | Automatic backups, clean shutdowns, accounts with their own permissions. |
 | 🆓 **Free where it matters** | Everything needed to run a server is free. |
 
-> 🚧 **Beta.** The app is usable every day, but bugs are possible. Tell us what you find: it shapes what comes next.
+> 🚧 **Open beta.** The app is usable every day, but bugs are possible. Tell us what you find: it shapes what comes next.
+>
+> 🎁 **The Advanced plan is free for the whole beta.** Click any Advanced feature in the app and it is unlocked.
 
 ## 🧰 What it does
 
@@ -52,7 +54,7 @@
 
 Everything needed to run a server is **free**: install, worlds, mods, backups, moderation, scheduler, Discord status and alerts.
 
-A few comfort features belong to an optional **Advanced** plan, such as automatic restart after a crash, automatic game updates, the chat bridge between the game and Discord, statistics and the spawn menu. A 7-day free trial lets you try them. Payment is not open yet.
+A few comfort features belong to an optional **Advanced** plan, such as automatic restart after a crash, automatic game updates, the chat bridge between the game and Discord, statistics and the spawn menu. **During the beta they are free for everyone.** After the beta, a 7-day free trial will let you try them. Payment is not open yet.
 
 </details>
 
@@ -125,7 +127,9 @@ This repository only holds the application's releases.
 
 </div>
 
-> 🚧 **Bêta.** L'application s'utilise tous les jours, mais des défauts sont possibles. Dites-nous ce que vous trouvez : c'est ce qui décide de la suite.
+> 🚧 **Bêta ouverte.** L'application s'utilise tous les jours, mais des défauts sont possibles. Dites-nous ce que vous trouvez : c'est ce qui décide de la suite.
+>
+> 🎁 **L'offre Avancé est offerte pendant toute la bêta.** Cliquez sur une fonction avancée dans l'application, elle se débloque.
 
 ### 🧰 Ce que fait l'application
 
@@ -148,7 +152,7 @@ This repository only holds the application's releases.
 
 Tout ce qui fait tourner un serveur est **gratuit** : installation, mondes, mods, sauvegardes, modération, planificateur, état et alertes sur Discord.
 
-Quelques fonctions de confort font partie d'une offre **Avancé**, facultative : relance après un plantage, mise à jour automatique du jeu, discussion entre le jeu et Discord, statistiques, apparition d'objets. Une période d'essai de 7 jours permet de les essayer. Le paiement n'est pas encore ouvert.
+Quelques fonctions de confort font partie d'une offre **Avancé**, facultative : relance après un plantage, mise à jour automatique du jeu, discussion entre le jeu et Discord, statistiques, apparition d'objets. **Pendant la bêta, elles sont offertes à tous.** Après la bêta, une période d'essai de 7 jours permettra de les essayer. Le paiement n'est pas encore ouvert.
 
 </details>
 
