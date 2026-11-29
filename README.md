@@ -4,7 +4,7 @@
 
 # DST Server Manager
 
-**Run your Don't Starve Together dedicated server on Windows, without a single command line.**
+**Run your Don't Starve Together dedicated server on Windows, without touching the command line.**
 
 [![Latest version](https://img.shields.io/github/v/release/Ozibaldone/DST-Server-Manager-Releases?label=latest%20version&color=c2410c)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Ozibaldone/DST-Server-Manager-Releases/total?label=downloads&color=57534e)](../../releases)
@@ -25,11 +25,11 @@
 | | |
 |---|---|
 | **One click to install** | The app downloads the game server for you and keeps it up to date. |
-| **Worlds made easy** | Surface, caves, world settings and mods, all from clear screens. |
+| **Worlds made easy** | Forest, Caves, world settings and mods, all from clear screens. |
 | **Safe by default** | Automatic backups, clean shutdowns, accounts with their own permissions. |
 | **Free where it matters** | Everything needed to run a server is free. |
 
-> **Open beta.** The app is usable every day, but bugs are possible. Tell us what you find: it shapes what comes next.
+> **Open beta.** The app is stable enough for daily use, but expect some bugs. Tell us what you find: it shapes what comes next.
 >
 > **The Advanced plan is free for the whole beta.** Click any Advanced feature in the app and it is unlocked.
 
@@ -38,11 +38,11 @@
 | Feature | What you get |
 |---|---|
 | **Server** | Installs and updates the dedicated server. Starts, stops and restarts your worlds, and warns players first. |
-| **Worlds** | A cluster in a few steps: game mode, surface and caves, world generation. Several clusters side by side. A live console for each world. |
+| **Worlds** | A cluster in a few steps: playstyle, Forest and Caves, world generation. Several clusters side by side. A live console for each world. |
 | **Mods** | Add mods from the Steam Workshop. Their options show up as real settings. Updates are handled for you. |
 | **Backups** | Automatic and manual backups, restore and rollback. |
-| **Players** | Who is online, player records, kick and ban, admin roles. |
-| **Scheduler** | Planned restarts, announcements and backups. |
+| **Players** | Who is online, player cards, kick and ban, admin roles. |
+| **Scheduler** | Scheduled restarts, announcements and backups. |
 | **Discord** | A bot for your own Discord server: status, alerts, announcements and commands. |
 | **Access** | One account per person, with its own password and permissions, a PIN per device, and a log of who did what. |
 | **Languages** | English and French. Each account keeps its own language. |
@@ -54,7 +54,7 @@
 
 Everything needed to run a server is **free**: install, worlds, mods, backups, moderation, scheduler, Discord status and alerts.
 
-A few comfort features belong to an optional **Advanced** plan, such as automatic restart after a crash, automatic game updates, the chat bridge between the game and Discord, statistics and the spawn menu. **During the beta they are free for everyone.** After the beta, a 7-day free trial will let you try them. Payment is not open yet.
+A few convenience features belong to an optional **Advanced** plan, such as automatic restart after a crash, automatic game updates, the chat bridge between the game and Discord, statistics and the Spawn menu. **During the beta they are free for everyone.** After the beta, a 7-day free trial will let you try them. Paid subscriptions aren't available yet.
 
 </details>
 
@@ -70,11 +70,11 @@ A few comfort features belong to an optional **Advanced** plan, such as automati
 | Disk space | About 6 GB |
 | Game account | A Klei account, to create your server token |
 
-> The installer is not signed yet: Windows may show an "unknown publisher" warning. Choose **More info**, then **Run anyway**.
+> The installer isn't signed yet: Windows may show an "unknown publisher" warning. Choose **More info**, then **Run anyway**.
 
 ## Updates
 
-The app updates itself: it learns about a new version within the hour, shows you what changed, and installs it when you click. Nothing to download again. Every [release](../../releases) lists what is new.
+The app updates itself: it checks for new versions every hour, shows you what changed, and installs it when you click. Nothing to download again. Every [release](../../releases) lists what is new.
 
 ## Bugs and ideas
 
@@ -111,9 +111,9 @@ Tokens and passwords are hidden by default and never leave your PC.
 
 ## Usage statistics
 
-To know how the app is used, it sends a small anonymous report once a day: its version and language, how many clusters and worlds you have, the Workshop numbers of your active mods, and which features are on (Discord, automatic backups, scheduler, plan).
+To know how the app is used, it sends a small anonymous report once a day: its version and language, how many clusters and worlds you have, the Workshop IDs of your active mods, and which features are on (Discord, automatic backups, scheduler, plan).
 
-No name, no email, no cluster, world or player name, and your IP address is not stored with the report. The app shows you the exact report in its settings, tells you about it on first launch, and nothing is sent before that. One switch turns it off, and what was stored for your installation is then erased.
+No names, no email addresses, no cluster, world or player names. Your IP address isn't stored with the report. The app shows you the exact report in its settings, tells you about it on first launch, and nothing is sent before that. One switch turns it off, and what was stored for your installation is then erased.
 
 ## Notice
 
