@@ -12,7 +12,7 @@
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0369a1)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20Fran%C3%A7ais-15803d)
 
-### [Download](../../releases/latest) · [Discord](https://discord.gg/t4uajTVNCx) · [What's new](../../releases)
+### [Website](https://dst-server-manager.app) · [Download](../../releases/latest) · [Discord](https://discord.gg/t4uajTVNCx) · [What's new](../../releases)
 
 **English** · [Français](#français)
 
@@ -129,7 +129,7 @@ This repository only holds the application's releases.
 
 **Faites tourner votre serveur dédié Don't Starve Together sous Windows, sans une seule ligne de commande.**
 
-### [Télécharger](../../releases/latest) · [Discord](https://discord.gg/t4uajTVNCx) · [Nouveautés](../../releases)
+### [Site](https://dst-server-manager.app) · [Télécharger](../../releases/latest) · [Discord](https://discord.gg/t4uajTVNCx) · [Nouveautés](../../releases)
 
 </div>
 
