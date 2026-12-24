@@ -33,6 +33,10 @@
 >
 > **The Advanced plan is free for the whole beta.** Click any Advanced feature in the app and it is unlocked.
 
+## Coming next: Don't Starve Elsewhere (DSE)
+
+Klei is making a new game, **Don't Starve Elsewhere** (DSE). Support for DSE servers is planned: our goal is to make the app DSE compatible at launch, so you can host your DSE world the same easy way, as soon as Klei opens dedicated servers.
+
 ## What it does
 
 | Feature | What you get |
@@ -136,6 +140,10 @@ This repository only holds the application's releases.
 > **Bêta ouverte.** L'application s'utilise tous les jours, mais des défauts sont possibles. Dites-nous ce que vous trouvez : c'est ce qui décide de la suite.
 >
 > **L'offre Avancé est offerte pendant toute la bêta.** Cliquez sur une fonction avancée dans l'application, elle se débloque.
+
+### Bientôt : Don't Starve Elsewhere (DSE)
+
+Klei prépare un nouveau jeu, **Don't Starve Elsewhere** (DSE). La prise en charge des serveurs DSE est prévue : notre objectif est une application compatible DSE dès la sortie, pour héberger votre monde DSE aussi simplement, dès que Klei ouvrira les serveurs dédiés.
 
 ### Ce que fait l'application
 
